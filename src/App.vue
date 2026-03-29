@@ -35,10 +35,8 @@ function reset() {
       </button>
       <div>
         <span class="text-2xl">Counter: {{ count }}</span>
-      <div      class="test">
-      hello this is a husky test 3
+      </div>
+      <div class="test">hello this is a husky test 4</div>
     </div>
-    </div>
-    test4
   </main>
 </template>
