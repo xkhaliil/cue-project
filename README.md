@@ -1,29 +1,21 @@
-# cue-project
+om># cue-project
 
-This template should help get you started developing with Vue 3 in Vite.
+Vue 3 + Vite starter template, preconfigured with TypeScript, Tailwind CSS, and a testing/linting toolchain.
 
-## Recommended IDE Setup
+## What it does
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+This is a scaffolded single-page app entry point (`src/main.ts` mounts `App.vue` into `#app`) built on Vite's Vue + TypeScript template. It ships with Tailwind CSS wired in via the Vite plugin, Vue DevTools support in development, and a Vitest + jsdom + Testing Library setup for component tests (`src/tests/app.test.ts`). Linting combines ESLint (with the Vue and TypeScript configs) and oxlint, formatted with Prettier, and a Husky pre-commit hook runs lint-staged before each commit.
 
-## Recommended Browser Setup
+## Tech stack
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **Framework:** Vue 3, Vite
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS (`@tailwindcss/vite`)
+- **Testing:** Vitest, jsdom, @testing-library/vue
+- **Linting/formatting:** ESLint, eslint-plugin-vue, oxlint, Prettier
+- **Tooling:** Husky, lint-staged, vue-tsc, vite-plugin-vue-devtools
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Getting started
 
 ```sh
 npm install
@@ -41,8 +33,37 @@ npm run dev
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+### Run unit tests
+
+```sh
+npm run test:run
+```
+
+### Lint with ESLint
 
 ```sh
 npm run lint
 ```
+
+## Recommended IDE Setup
+
+[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+
+## Recommended Browser Setup
+
+- Chromium-based browsers (Chrome, Edge, Brave, etc.):
+  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
+- Firefox:
+  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+
+## Type Support for `.vue` Imports in TS
+
+TypeScript cannot handle type information for `.vue` imports by default, so `vue-tsc` replaces the `tsc` CLI for type checking. In editors, [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) makes the TypeScript language service aware of `.vue` types.
+
+<!-- TODO: add a screenshot once the app has visible UI beyond the default template -->
+
+## License
+
+No license file is present in this repository yet.
